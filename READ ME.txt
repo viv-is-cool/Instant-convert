@@ -1,0 +1,8 @@
+Hi thank you for downloading Instant Convert
+
+just run the Setup.bat file and wait for it to complete
+*if ffmpeg throws an error while installing the nun the following command in a powershell window 'winget install ffmpeg'
+
+After running the installer please run the 'Instant convert.bat' file to start the program
+
+wishing you a good converting experience!
